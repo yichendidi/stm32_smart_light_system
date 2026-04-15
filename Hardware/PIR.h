@@ -5,7 +5,7 @@
 
 /**
   * 热释电/有人活动输入（README 引脚分配）
-  * - PIR/开关1：PA8
+  * - PIR/开关1：PA11
   * - PIR/开关2：PB10
   * - PIR/开关3：PB11
   *
@@ -28,7 +28,7 @@
   * 返 回 值：无
   *
   * 默认配置：
-  * - PA8/PB10/PB11 配置为上拉输入（GPIO_Mode_IPU）
+  * - PA11/PB10/PB11 配置为上拉输入（GPIO_Mode_IPU）
   *   这样在开关断开（悬空）时默认为 1，开关闭合到 GND 时读到 0（低有效）。
   */
 void PIR_Init(void);
